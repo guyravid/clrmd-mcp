@@ -1,4 +1,5 @@
-﻿FROM mcr.microsoft.com/dotnet/runtime:10.0 AS base
+FROM mcr.microsoft.com/dotnet/runtime:10.0 AS base
+ENV APP_UID=1654
 USER $APP_UID
 WORKDIR /app
 
